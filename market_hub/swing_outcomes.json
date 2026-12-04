@@ -10816,5 +10816,152 @@
         "score": 79.03
       }
     ]
+  },
+  {
+    "signal_id": "ICP_USDT|short|2026-12-04T16:28:29.837936+00:00",
+    "created_at_utc": "2026-12-04T16:28:29.837936+00:00",
+    "symbol": "ICP_USDT",
+    "direction": "short",
+    "rank": 1,
+    "score": 84.91,
+    "grade": "A",
+    "entry_lower": 1.797,
+    "entry_upper": 1.833,
+    "entry_source": "1H supply",
+    "stop_loss": 1.8553357142857143,
+    "tp1": 1.7343285714285712,
+    "tp2": 1.6536571428571425,
+    "runner_target": 1.4184225,
+    "runner_move_pct": 21.85,
+    "position_plan": {
+      "base_risk_pct": 0.65,
+      "size_label": "FULL",
+      "risk_modifier": 1.0,
+      "recommended_risk_pct": 0.65,
+      "notional_equity_multiple": 0.293,
+      "tp1_close_fraction": 0.35,
+      "tp2_close_fraction": 0.35,
+      "runner_fraction": 0.3,
+      "target_total_r": 5.05,
+      "projected_account_profit_pct": 3.28
+    },
+    "status": "PENDING_ENTRY",
+    "outcome": null,
+    "entry_time_utc": null,
+    "closed_at_utc": null,
+    "tp1_hit": false,
+    "tp1_hit_at_utc": null,
+    "tp2_hit": false,
+    "tp2_hit_at_utc": null,
+    "runner_hit": false,
+    "runner_hit_at_utc": null,
+    "protect_1r_hit": false,
+    "mfe_r": null,
+    "mae_r": null,
+    "promotion_history": [
+      {
+        "at_utc": "2026-12-04T16:28:29.837936+00:00",
+        "rank": 1,
+        "score": 84.91
+      }
+    ]
+  },
+  {
+    "signal_id": "VIRTUAL_USDT|short|2026-12-04T16:28:29.837936+00:00",
+    "created_at_utc": "2026-12-04T16:28:29.837936+00:00",
+    "symbol": "VIRTUAL_USDT",
+    "direction": "short",
+    "rank": 2,
+    "score": 80.33,
+    "grade": "A",
+    "entry_lower": 0.3179,
+    "entry_upper": 0.3274,
+    "entry_source": "1H supply",
+    "stop_loss": 0.33138964285714284,
+    "tp1": 0.3051707142857143,
+    "tp2": 0.2876914285714286,
+    "runner_target": 0.23301782999999998,
+    "runner_move_pct": 27.78,
+    "position_plan": {
+      "base_risk_pct": 0.65,
+      "size_label": "FULL",
+      "risk_modifier": 1.0,
+      "recommended_risk_pct": 0.55,
+      "notional_equity_multiple": 0.203,
+      "tp1_close_fraction": 0.35,
+      "tp2_close_fraction": 0.35,
+      "runner_fraction": 0.3,
+      "target_total_r": 5.177,
+      "projected_account_profit_pct": 2.85
+    },
+    "status": "PENDING_ENTRY",
+    "outcome": null,
+    "entry_time_utc": null,
+    "closed_at_utc": null,
+    "tp1_hit": false,
+    "tp1_hit_at_utc": null,
+    "tp2_hit": false,
+    "tp2_hit_at_utc": null,
+    "runner_hit": false,
+    "runner_hit_at_utc": null,
+    "protect_1r_hit": false,
+    "mfe_r": null,
+    "mae_r": null,
+    "promotion_history": [
+      {
+        "at_utc": "2026-12-04T16:28:29.837936+00:00",
+        "rank": 2,
+        "score": 80.33
+      }
+    ]
+  },
+  {
+    "signal_id": "ONDO_USDT|short|2026-12-04T16:28:29.837936+00:00",
+    "created_at_utc": "2026-12-04T16:28:29.837936+00:00",
+    "symbol": "ONDO_USDT",
+    "direction": "short",
+    "rank": 3,
+    "score": 80.31,
+    "grade": "A",
+    "entry_lower": 0.2539,
+    "entry_upper": 0.2613,
+    "entry_source": "1H supply",
+    "stop_loss": 0.2620585714285714,
+    "tp1": 0.24868285714285715,
+    "tp2": 0.2397657142857143,
+    "runner_target": 0.19943392,
+    "runner_move_pct": 22.58,
+    "position_plan": {
+      "base_risk_pct": 0.65,
+      "size_label": "FULL",
+      "risk_modifier": 1.0,
+      "recommended_risk_pct": 0.3,
+      "notional_equity_multiple": 0.173,
+      "tp1_close_fraction": 0.35,
+      "tp2_close_fraction": 0.35,
+      "runner_fraction": 0.3,
+      "target_total_r": 6.014,
+      "projected_account_profit_pct": 1.8
+    },
+    "status": "PENDING_ENTRY",
+    "outcome": null,
+    "entry_time_utc": null,
+    "closed_at_utc": null,
+    "tp1_hit": false,
+    "tp1_hit_at_utc": null,
+    "tp2_hit": false,
+    "tp2_hit_at_utc": null,
+    "runner_hit": false,
+    "runner_hit_at_utc": null,
+    "protect_1r_hit": false,
+    "mfe_r": null,
+    "mae_r": null,
+    "promotion_history": [
+      {
+        "at_utc": "2026-12-04T16:28:29.837936+00:00",
+        "rank": 3,
+        "score": 80.31
+      }
+    ]
   }
 ]
