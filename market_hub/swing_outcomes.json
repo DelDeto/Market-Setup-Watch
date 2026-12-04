@@ -10464,7 +10464,7 @@
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
-    "mfe_r": 4.267,
+    "mfe_r": 4.305,
     "mae_r": -0.129,
     "promotion_history": [
       {
@@ -10961,6 +10961,55 @@
         "at_utc": "2026-12-04T16:28:29.837936+00:00",
         "rank": 3,
         "score": 80.31
+      }
+    ]
+  },
+  {
+    "signal_id": "MSFTSTOCK_USDT|short|2026-12-04T23:30:23.370633+00:00",
+    "created_at_utc": "2026-12-04T23:30:23.370633+00:00",
+    "symbol": "MSFTSTOCK_USDT",
+    "direction": "short",
+    "rank": 1,
+    "score": 83.9,
+    "grade": "A",
+    "entry_lower": 452.59,
+    "entry_upper": 454.38,
+    "entry_source": "1H supply",
+    "stop_loss": 460.4330357142857,
+    "tp1": 439.5889285714286,
+    "tp2": 425.6928571428572,
+    "runner_target": 385.46225,
+    "runner_move_pct": 15.0,
+    "position_plan": {
+      "base_risk_pct": 0.65,
+      "size_label": "FULL",
+      "risk_modifier": 1.0,
+      "recommended_risk_pct": 0.65,
+      "notional_equity_multiple": 0.424,
+      "tp1_close_fraction": 0.35,
+      "tp2_close_fraction": 0.35,
+      "runner_fraction": 0.3,
+      "target_total_r": 5.037,
+      "projected_account_profit_pct": 3.27
+    },
+    "status": "PENDING_ENTRY",
+    "outcome": null,
+    "entry_time_utc": null,
+    "closed_at_utc": null,
+    "tp1_hit": false,
+    "tp1_hit_at_utc": null,
+    "tp2_hit": false,
+    "tp2_hit_at_utc": null,
+    "runner_hit": false,
+    "runner_hit_at_utc": null,
+    "protect_1r_hit": false,
+    "mfe_r": null,
+    "mae_r": null,
+    "promotion_history": [
+      {
+        "at_utc": "2026-12-04T23:30:23.370633+00:00",
+        "rank": 1,
+        "score": 83.9
       }
     ]
   }
