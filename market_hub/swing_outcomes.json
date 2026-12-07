@@ -11003,8 +11003,8 @@
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": false,
-    "mfe_r": 0.532,
-    "mae_r": 0.12,
+    "mfe_r": 0.746,
+    "mae_r": -0.071,
     "promotion_history": [
       {
         "at_utc": "2026-12-04T23:30:23.370633+00:00",
