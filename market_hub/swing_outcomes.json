@@ -11188,19 +11188,19 @@
       "target_total_r": 7.298,
       "projected_account_profit_pct": 4.74
     },
-    "status": "PENDING_ENTRY",
-    "outcome": null,
-    "entry_time_utc": null,
+    "status": "ACTIVE",
+    "outcome": "WIN",
+    "entry_time_utc": "2026-12-08T21:00:00+00:00",
     "closed_at_utc": null,
-    "tp1_hit": false,
-    "tp1_hit_at_utc": null,
+    "tp1_hit": true,
+    "tp1_hit_at_utc": "2026-12-09T01:00:00+00:00",
     "tp2_hit": false,
     "tp2_hit_at_utc": null,
     "runner_hit": false,
     "runner_hit_at_utc": null,
-    "protect_1r_hit": false,
-    "mfe_r": null,
-    "mae_r": null,
+    "protect_1r_hit": true,
+    "mfe_r": 3.674,
+    "mae_r": 0.684,
     "promotion_history": [
       {
         "at_utc": "2026-12-08T20:57:46.051345+00:00",
@@ -11304,6 +11304,109 @@
         "at_utc": "2026-12-08T20:57:46.051345+00:00",
         "rank": 3,
         "score": 79.91
+      },
+      {
+        "at_utc": "2026-12-09T05:37:30.871762+00:00",
+        "rank": 1,
+        "score": 84.95
+      }
+    ]
+  },
+  {
+    "signal_id": "SOXL_USDT|short|2026-12-09T05:37:30.871762+00:00",
+    "created_at_utc": "2026-12-09T05:37:30.871762+00:00",
+    "symbol": "SOXL_USDT",
+    "direction": "short",
+    "rank": 2,
+    "score": 82.91,
+    "grade": "A",
+    "entry_lower": 31.95,
+    "entry_upper": 32.75,
+    "entry_source": "1H supply",
+    "stop_loss": 33.38792857142857,
+    "tp1": 30.27414285714287,
+    "tp2": 28.19828571428574,
+    "runner_target": 24.66,
+    "runner_move_pct": 23.77,
+    "position_plan": {
+      "base_risk_pct": 0.65,
+      "size_label": "FULL",
+      "risk_modifier": 1.0,
+      "recommended_risk_pct": 0.55,
+      "notional_equity_multiple": 0.171,
+      "tp1_close_fraction": 0.35,
+      "tp2_close_fraction": 0.35,
+      "runner_fraction": 0.3,
+      "target_total_r": 4.323,
+      "projected_account_profit_pct": 2.38
+    },
+    "status": "PENDING_ENTRY",
+    "outcome": null,
+    "entry_time_utc": null,
+    "closed_at_utc": null,
+    "tp1_hit": false,
+    "tp1_hit_at_utc": null,
+    "tp2_hit": false,
+    "tp2_hit_at_utc": null,
+    "runner_hit": false,
+    "runner_hit_at_utc": null,
+    "protect_1r_hit": false,
+    "mfe_r": null,
+    "mae_r": null,
+    "promotion_history": [
+      {
+        "at_utc": "2026-12-09T05:37:30.871762+00:00",
+        "rank": 2,
+        "score": 82.91
+      }
+    ]
+  },
+  {
+    "signal_id": "MRVLSTOCK_USDT|short|2026-12-09T05:37:30.871762+00:00",
+    "created_at_utc": "2026-12-09T05:37:30.871762+00:00",
+    "symbol": "MRVLSTOCK_USDT",
+    "direction": "short",
+    "rank": 3,
+    "score": 80.86,
+    "grade": "A",
+    "entry_lower": 145.54,
+    "entry_upper": 146.7,
+    "entry_source": "1H supply",
+    "stop_loss": 148.36007142857142,
+    "tp1": 141.63985714285718,
+    "tp2": 137.15971428571436,
+    "runner_target": 124.202,
+    "runner_move_pct": 15.0,
+    "position_plan": {
+      "base_risk_pct": 0.65,
+      "size_label": "FULL",
+      "risk_modifier": 1.0,
+      "recommended_risk_pct": 0.3,
+      "notional_equity_multiple": 0.196,
+      "tp1_close_fraction": 0.35,
+      "tp2_close_fraction": 0.35,
+      "runner_fraction": 0.3,
+      "target_total_r": 5.035,
+      "projected_account_profit_pct": 1.51
+    },
+    "status": "PENDING_ENTRY",
+    "outcome": null,
+    "entry_time_utc": null,
+    "closed_at_utc": null,
+    "tp1_hit": false,
+    "tp1_hit_at_utc": null,
+    "tp2_hit": false,
+    "tp2_hit_at_utc": null,
+    "runner_hit": false,
+    "runner_hit_at_utc": null,
+    "protect_1r_hit": false,
+    "mfe_r": null,
+    "mae_r": null,
+    "promotion_history": [
+      {
+        "at_utc": "2026-12-09T05:37:30.871762+00:00",
+        "rank": 3,
+        "score": 80.86
       }
     ]
   }
