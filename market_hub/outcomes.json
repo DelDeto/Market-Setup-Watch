@@ -194840,7 +194840,7 @@
     "entry_time_utc": "2026-12-05T04:45:00+00:00",
     "closed_at_utc": null,
     "outcome": null,
-    "mfe_r": 0.371,
+    "mfe_r": 0.47,
     "mae_r": 0.691,
     "management": {
       "protect_at_r": 1.0,
@@ -197560,7 +197560,7 @@
     "entry_time_utc": "2026-12-06T03:45:00+00:00",
     "closed_at_utc": null,
     "outcome": null,
-    "mfe_r": 1.823,
+    "mfe_r": 1.938,
     "mae_r": 0.0,
     "management": {
       "protect_at_r": 1.0,
@@ -199238,11 +199238,11 @@
       "participation_aligned": false,
       "market_context_aligned": false
     },
-    "status": "ACTIVE",
+    "status": "CLOSED",
     "entry_time_utc": "2026-12-06T13:15:00+00:00",
-    "closed_at_utc": null,
-    "outcome": null,
-    "mfe_r": 2.035,
+    "closed_at_utc": "2026-12-11T17:00:00+00:00",
+    "outcome": "WIN",
+    "mfe_r": 2.161,
     "mae_r": 0.877,
     "management": {
       "protect_at_r": 1.0,
@@ -199255,7 +199255,7 @@
       "partial_reached_at_utc": "2026-12-10T08:00:00+00:00",
       "trail_reached_at_utc": "2026-12-10T08:00:00+00:00",
       "raw_loss_after_protect": false,
-      "raw_realized_r": null
+      "raw_realized_r": 2.107
     },
     "checkpoints_r": {
       "1h": -0.154,
@@ -210241,9 +210241,9 @@
     "selector": {
       "target_r": 2.0,
       "tp1": 0.04979142857142858,
-      "status": "ACTIVE",
-      "outcome": null,
-      "closed_at_utc": null
+      "status": "CLOSED",
+      "outcome": "WIN",
+      "closed_at_utc": "2026-12-10T12:30:00+00:00"
     },
     "position_plan": null,
     "stop_loss": 0.04417928571428571,
@@ -211989,7 +211989,7 @@
     "selector": {
       "target_r": 2.0,
       "tp1": 36.20214285714285,
-      "status": "PENDING_ENTRY",
+      "status": "ACTIVE",
       "outcome": null,
       "closed_at_utc": null
     },
@@ -212009,12 +212009,12 @@
       "participation_aligned": true,
       "market_context_aligned": false
     },
-    "status": "PENDING_ENTRY",
-    "entry_time_utc": null,
+    "status": "ACTIVE",
+    "entry_time_utc": "2026-12-11T15:15:00+00:00",
     "closed_at_utc": null,
     "outcome": null,
-    "mfe_r": null,
-    "mae_r": null,
+    "mfe_r": 0.192,
+    "mae_r": 0.336,
     "management": {
       "protect_at_r": 1.0,
       "partial_at_r": 2.0,
@@ -212029,7 +212029,7 @@
       "raw_realized_r": null
     },
     "checkpoints_r": {
-      "1h": null,
+      "1h": -0.124,
       "4h": null,
       "24h": null
     },
@@ -212055,7 +212055,7 @@
     "selector": {
       "target_r": 2.0,
       "tp1": 596.9807142857143,
-      "status": "PENDING_ENTRY",
+      "status": "ACTIVE",
       "outcome": null,
       "closed_at_utc": null
     },
@@ -212075,12 +212075,12 @@
       "participation_aligned": true,
       "market_context_aligned": false
     },
-    "status": "PENDING_ENTRY",
-    "entry_time_utc": null,
+    "status": "ACTIVE",
+    "entry_time_utc": "2026-12-11T11:45:00+00:00",
     "closed_at_utc": null,
     "outcome": null,
-    "mfe_r": null,
-    "mae_r": null,
+    "mfe_r": 0.264,
+    "mae_r": 0.401,
     "management": {
       "protect_at_r": 1.0,
       "partial_at_r": 2.0,
@@ -212095,8 +212095,8 @@
       "raw_realized_r": null
     },
     "checkpoints_r": {
-      "1h": null,
-      "4h": null,
+      "1h": 0.172,
+      "4h": -0.03,
       "24h": null
     },
     "correlation_suppressed": false,
@@ -212706,9 +212706,9 @@
     "selector": {
       "target_r": 2.0,
       "tp1": 29.74257142857143,
-      "status": "PENDING_ENTRY",
-      "outcome": null,
-      "closed_at_utc": null
+      "status": "CLOSED",
+      "outcome": "AMBIGUOUS",
+      "closed_at_utc": "2026-12-11T09:45:00+00:00"
     },
     "position_plan": null,
     "stop_loss": 30.443714285714286,
@@ -212726,28 +212726,28 @@
       "participation_aligned": true,
       "market_context_aligned": true
     },
-    "status": "PENDING_ENTRY",
-    "entry_time_utc": null,
-    "closed_at_utc": null,
-    "outcome": null,
-    "mfe_r": null,
-    "mae_r": null,
+    "status": "CLOSED",
+    "entry_time_utc": "2026-12-11T09:45:00+00:00",
+    "closed_at_utc": "2026-12-11T09:45:00+00:00",
+    "outcome": "LOSS",
+    "mfe_r": 2.225,
+    "mae_r": 1.198,
     "management": {
       "protect_at_r": 1.0,
       "partial_at_r": 2.0,
       "trail_at_r": 2.0,
-      "protect_reached": false,
-      "partial_reached": false,
-      "trail_reached": false,
-      "protect_reached_at_utc": null,
-      "partial_reached_at_utc": null,
-      "trail_reached_at_utc": null,
-      "raw_loss_after_protect": false,
-      "raw_realized_r": null
+      "protect_reached": true,
+      "partial_reached": true,
+      "trail_reached": true,
+      "protect_reached_at_utc": "2026-12-11T09:45:00+00:00",
+      "partial_reached_at_utc": "2026-12-11T09:45:00+00:00",
+      "trail_reached_at_utc": "2026-12-11T09:45:00+00:00",
+      "raw_loss_after_protect": true,
+      "raw_realized_r": -1.0
     },
     "checkpoints_r": {
-      "1h": null,
-      "4h": null,
+      "1h": -4.193,
+      "4h": -5.22,
       "24h": null
     },
     "correlation_suppressed": false,
@@ -212772,9 +212772,9 @@
     "selector": {
       "target_r": 2.0,
       "tp1": 0.3346742857142858,
-      "status": "PENDING_ENTRY",
-      "outcome": null,
-      "closed_at_utc": null
+      "status": "CLOSED",
+      "outcome": "WIN",
+      "closed_at_utc": "2026-12-11T15:00:00+00:00"
     },
     "position_plan": null,
     "stop_loss": 0.34641285714285713,
@@ -212792,28 +212792,28 @@
       "participation_aligned": true,
       "market_context_aligned": true
     },
-    "status": "PENDING_ENTRY",
-    "entry_time_utc": null,
-    "closed_at_utc": null,
-    "outcome": null,
-    "mfe_r": null,
-    "mae_r": null,
+    "status": "CLOSED",
+    "entry_time_utc": "2026-12-11T12:30:00+00:00",
+    "closed_at_utc": "2026-12-11T14:45:00+00:00",
+    "outcome": "WIN",
+    "mfe_r": 1.942,
+    "mae_r": 0.613,
     "management": {
       "protect_at_r": 1.0,
       "partial_at_r": 2.0,
       "trail_at_r": 2.0,
-      "protect_reached": false,
+      "protect_reached": true,
       "partial_reached": false,
       "trail_reached": false,
-      "protect_reached_at_utc": null,
+      "protect_reached_at_utc": "2026-12-11T14:00:00+00:00",
       "partial_reached_at_utc": null,
       "trail_reached_at_utc": null,
       "raw_loss_after_protect": false,
-      "raw_realized_r": null
+      "raw_realized_r": 1.84
     },
     "checkpoints_r": {
-      "1h": null,
-      "4h": null,
+      "1h": 0.0,
+      "4h": 0.486,
       "24h": null
     },
     "correlation_suppressed": false,
@@ -212838,9 +212838,9 @@
     "selector": {
       "target_r": 2.0,
       "tp1": 56.691,
-      "status": "PENDING_ENTRY",
-      "outcome": null,
-      "closed_at_utc": null
+      "status": "CLOSED",
+      "outcome": "AMBIGUOUS",
+      "closed_at_utc": "2026-12-11T09:45:00+00:00"
     },
     "position_plan": null,
     "stop_loss": 55.5345,
@@ -212858,28 +212858,28 @@
       "participation_aligned": false,
       "market_context_aligned": false
     },
-    "status": "PENDING_ENTRY",
-    "entry_time_utc": null,
-    "closed_at_utc": null,
-    "outcome": null,
-    "mfe_r": null,
-    "mae_r": null,
+    "status": "CLOSED",
+    "entry_time_utc": "2026-12-11T09:45:00+00:00",
+    "closed_at_utc": "2026-12-11T09:45:00+00:00",
+    "outcome": "LOSS",
+    "mfe_r": 2.257,
+    "mae_r": 1.297,
     "management": {
       "protect_at_r": 1.0,
       "partial_at_r": 2.0,
       "trail_at_r": 2.0,
-      "protect_reached": false,
-      "partial_reached": false,
-      "trail_reached": false,
-      "protect_reached_at_utc": null,
-      "partial_reached_at_utc": null,
-      "trail_reached_at_utc": null,
-      "raw_loss_after_protect": false,
-      "raw_realized_r": null
+      "protect_reached": true,
+      "partial_reached": true,
+      "trail_reached": true,
+      "protect_reached_at_utc": "2026-12-11T09:45:00+00:00",
+      "partial_reached_at_utc": "2026-12-11T09:45:00+00:00",
+      "trail_reached_at_utc": "2026-12-11T09:45:00+00:00",
+      "raw_loss_after_protect": true,
+      "raw_realized_r": -1.0
     },
     "checkpoints_r": {
-      "1h": null,
-      "4h": null,
+      "1h": -4.773,
+      "4h": -5.811,
       "24h": null
     },
     "correlation_suppressed": false,
@@ -212970,9 +212970,9 @@
     "selector": {
       "target_r": 2.0,
       "tp1": 142.56700000000004,
-      "status": "PENDING_ENTRY",
-      "outcome": null,
-      "closed_at_utc": null
+      "status": "CLOSED",
+      "outcome": "LOSS",
+      "closed_at_utc": "2026-12-11T09:45:00+00:00"
     },
     "position_plan": {
       "grade": "A+",
@@ -213007,28 +213007,28 @@
       "participation_aligned": true,
       "market_context_aligned": true
     },
-    "status": "PENDING_ENTRY",
-    "entry_time_utc": null,
-    "closed_at_utc": null,
-    "outcome": null,
-    "mfe_r": null,
-    "mae_r": null,
+    "status": "CLOSED",
+    "entry_time_utc": "2026-12-11T09:30:00+00:00",
+    "closed_at_utc": "2026-12-11T09:45:00+00:00",
+    "outcome": "LOSS",
+    "mfe_r": 1.542,
+    "mae_r": 2.491,
     "management": {
       "protect_at_r": 1.0,
       "partial_at_r": 2.0,
       "trail_at_r": 2.0,
-      "protect_reached": false,
+      "protect_reached": true,
       "partial_reached": false,
       "trail_reached": false,
-      "protect_reached_at_utc": null,
+      "protect_reached_at_utc": "2026-12-11T09:30:00+00:00",
       "partial_reached_at_utc": null,
       "trail_reached_at_utc": null,
-      "raw_loss_after_protect": false,
-      "raw_realized_r": null
+      "raw_loss_after_protect": true,
+      "raw_realized_r": -1.0
     },
     "checkpoints_r": {
-      "1h": null,
-      "4h": null,
+      "1h": -1.257,
+      "4h": -2.301,
       "24h": null
     },
     "correlation_suppressed": false,
@@ -213077,9 +213077,9 @@
     "selector": {
       "target_r": 2.0,
       "tp1": 55.43771428571428,
-      "status": "PENDING_ENTRY",
-      "outcome": null,
-      "closed_at_utc": null
+      "status": "CLOSED",
+      "outcome": "WIN",
+      "closed_at_utc": "2026-12-11T09:30:00+00:00"
     },
     "position_plan": {
       "grade": "A+",
@@ -213114,28 +213114,28 @@
       "participation_aligned": true,
       "market_context_aligned": true
     },
-    "status": "PENDING_ENTRY",
-    "entry_time_utc": null,
-    "closed_at_utc": null,
-    "outcome": null,
-    "mfe_r": null,
-    "mae_r": null,
+    "status": "CLOSED",
+    "entry_time_utc": "2026-12-11T09:30:00+00:00",
+    "closed_at_utc": "2026-12-11T09:45:00+00:00",
+    "outcome": "LOSS",
+    "mfe_r": 2.347,
+    "mae_r": 3.176,
     "management": {
       "protect_at_r": 1.0,
       "partial_at_r": 2.0,
       "trail_at_r": 2.0,
-      "protect_reached": false,
-      "partial_reached": false,
-      "trail_reached": false,
-      "protect_reached_at_utc": null,
-      "partial_reached_at_utc": null,
-      "trail_reached_at_utc": null,
-      "raw_loss_after_protect": false,
-      "raw_realized_r": null
+      "protect_reached": true,
+      "partial_reached": true,
+      "trail_reached": true,
+      "protect_reached_at_utc": "2026-12-11T09:30:00+00:00",
+      "partial_reached_at_utc": "2026-12-11T09:30:00+00:00",
+      "trail_reached_at_utc": "2026-12-11T09:30:00+00:00",
+      "raw_loss_after_protect": true,
+      "raw_realized_r": -1.0
     },
     "checkpoints_r": {
-      "1h": null,
-      "4h": null,
+      "1h": -8.79,
+      "4h": -11.183,
       "24h": null
     },
     "correlation_suppressed": false,
@@ -213184,9 +213184,9 @@
     "selector": {
       "target_r": 2.0,
       "tp1": 0.7786385714285715,
-      "status": "PENDING_ENTRY",
-      "outcome": null,
-      "closed_at_utc": null
+      "status": "CLOSED",
+      "outcome": "LOSS",
+      "closed_at_utc": "2026-12-11T10:00:00+00:00"
     },
     "position_plan": null,
     "stop_loss": 0.7835307142857143,
@@ -213204,28 +213204,28 @@
       "participation_aligned": true,
       "market_context_aligned": true
     },
-    "status": "PENDING_ENTRY",
-    "entry_time_utc": null,
-    "closed_at_utc": null,
-    "outcome": null,
-    "mfe_r": null,
-    "mae_r": null,
+    "status": "CLOSED",
+    "entry_time_utc": "2026-12-11T09:45:00+00:00",
+    "closed_at_utc": "2026-12-11T10:00:00+00:00",
+    "outcome": "LOSS",
+    "mfe_r": 1.288,
+    "mae_r": 1.778,
     "management": {
       "protect_at_r": 1.0,
       "partial_at_r": 2.0,
       "trail_at_r": 2.0,
-      "protect_reached": false,
+      "protect_reached": true,
       "partial_reached": false,
       "trail_reached": false,
-      "protect_reached_at_utc": null,
+      "protect_reached_at_utc": "2026-12-11T09:45:00+00:00",
       "partial_reached_at_utc": null,
       "trail_reached_at_utc": null,
-      "raw_loss_after_protect": false,
-      "raw_realized_r": null
+      "raw_loss_after_protect": true,
+      "raw_realized_r": -1.0
     },
     "checkpoints_r": {
-      "1h": null,
-      "4h": null,
+      "1h": 1.656,
+      "4h": 5.642,
       "24h": null
     },
     "correlation_suppressed": false,
@@ -213250,9 +213250,9 @@
     "selector": {
       "target_r": 2.0,
       "tp1": 268.71028571428576,
-      "status": "PENDING_ENTRY",
-      "outcome": null,
-      "closed_at_utc": null
+      "status": "CLOSED",
+      "outcome": "AMBIGUOUS",
+      "closed_at_utc": "2026-12-11T09:45:00+00:00"
     },
     "position_plan": null,
     "stop_loss": 269.30985714285714,
@@ -213270,28 +213270,28 @@
       "participation_aligned": false,
       "market_context_aligned": true
     },
-    "status": "PENDING_ENTRY",
-    "entry_time_utc": null,
-    "closed_at_utc": null,
-    "outcome": null,
-    "mfe_r": null,
-    "mae_r": null,
+    "status": "CLOSED",
+    "entry_time_utc": "2026-12-11T09:45:00+00:00",
+    "closed_at_utc": "2026-12-11T09:45:00+00:00",
+    "outcome": "LOSS",
+    "mfe_r": 2.152,
+    "mae_r": 2.001,
     "management": {
       "protect_at_r": 1.0,
       "partial_at_r": 2.0,
       "trail_at_r": 2.0,
-      "protect_reached": false,
-      "partial_reached": false,
-      "trail_reached": false,
-      "protect_reached_at_utc": null,
-      "partial_reached_at_utc": null,
-      "trail_reached_at_utc": null,
-      "raw_loss_after_protect": false,
-      "raw_realized_r": null
+      "protect_reached": true,
+      "partial_reached": true,
+      "trail_reached": true,
+      "protect_reached_at_utc": "2026-12-11T09:45:00+00:00",
+      "partial_reached_at_utc": "2026-12-11T09:45:00+00:00",
+      "trail_reached_at_utc": "2026-12-11T09:45:00+00:00",
+      "raw_loss_after_protect": true,
+      "raw_realized_r": -1.0
     },
     "checkpoints_r": {
-      "1h": null,
-      "4h": null,
+      "1h": -6.104,
+      "4h": 14.36,
       "24h": null
     },
     "correlation_suppressed": false,
@@ -213316,9 +213316,9 @@
     "selector": {
       "target_r": 2.0,
       "tp1": 235.97514285714283,
-      "status": "PENDING_ENTRY",
-      "outcome": null,
-      "closed_at_utc": null
+      "status": "CLOSED",
+      "outcome": "LOSS",
+      "closed_at_utc": "2026-12-11T10:15:00+00:00"
     },
     "position_plan": null,
     "stop_loss": 237.53492857142857,
@@ -213336,12 +213336,12 @@
       "participation_aligned": false,
       "market_context_aligned": true
     },
-    "status": "PENDING_ENTRY",
-    "entry_time_utc": null,
-    "closed_at_utc": null,
-    "outcome": null,
-    "mfe_r": null,
-    "mae_r": null,
+    "status": "CLOSED",
+    "entry_time_utc": "2026-12-11T09:45:00+00:00",
+    "closed_at_utc": "2026-12-11T10:15:00+00:00",
+    "outcome": "LOSS",
+    "mfe_r": 0.702,
+    "mae_r": 5.087,
     "management": {
       "protect_at_r": 1.0,
       "partial_at_r": 2.0,
@@ -213353,11 +213353,11 @@
       "partial_reached_at_utc": null,
       "trail_reached_at_utc": null,
       "raw_loss_after_protect": false,
-      "raw_realized_r": null
+      "raw_realized_r": -1.0
     },
     "checkpoints_r": {
-      "1h": null,
-      "4h": null,
+      "1h": -4.222,
+      "4h": -2.241,
       "24h": null
     },
     "correlation_suppressed": false,
@@ -213382,9 +213382,9 @@
     "selector": {
       "target_r": 2.0,
       "tp1": 135.63157142857145,
-      "status": "PENDING_ENTRY",
-      "outcome": null,
-      "closed_at_utc": null
+      "status": "CLOSED",
+      "outcome": "LOSS",
+      "closed_at_utc": "2026-12-11T10:00:00+00:00"
     },
     "position_plan": null,
     "stop_loss": 137.35421428571428,
@@ -213402,28 +213402,28 @@
       "participation_aligned": false,
       "market_context_aligned": true
     },
-    "status": "PENDING_ENTRY",
-    "entry_time_utc": null,
-    "closed_at_utc": null,
-    "outcome": null,
-    "mfe_r": null,
-    "mae_r": null,
+    "status": "CLOSED",
+    "entry_time_utc": "2026-12-11T09:30:00+00:00",
+    "closed_at_utc": "2026-12-11T10:00:00+00:00",
+    "outcome": "LOSS",
+    "mfe_r": 1.289,
+    "mae_r": 1.863,
     "management": {
       "protect_at_r": 1.0,
       "partial_at_r": 2.0,
       "trail_at_r": 2.0,
-      "protect_reached": false,
+      "protect_reached": true,
       "partial_reached": false,
       "trail_reached": false,
-      "protect_reached_at_utc": null,
+      "protect_reached_at_utc": "2026-12-11T09:30:00+00:00",
       "partial_reached_at_utc": null,
       "trail_reached_at_utc": null,
-      "raw_loss_after_protect": false,
-      "raw_realized_r": null
+      "raw_loss_after_protect": true,
+      "raw_realized_r": -1.0
     },
     "checkpoints_r": {
-      "1h": null,
-      "4h": null,
+      "1h": -2.543,
+      "4h": -3.744,
       "24h": null
     },
     "correlation_suppressed": false,
@@ -213448,9 +213448,9 @@
     "selector": {
       "target_r": 2.0,
       "tp1": 339.88628571428575,
-      "status": "PENDING_ENTRY",
-      "outcome": null,
-      "closed_at_utc": null
+      "status": "CLOSED",
+      "outcome": "LOSS",
+      "closed_at_utc": "2026-12-11T10:00:00+00:00"
     },
     "position_plan": null,
     "stop_loss": 345.75685714285714,
@@ -213468,12 +213468,12 @@
       "participation_aligned": true,
       "market_context_aligned": true
     },
-    "status": "PENDING_ENTRY",
-    "entry_time_utc": null,
-    "closed_at_utc": null,
-    "outcome": null,
-    "mfe_r": null,
-    "mae_r": null,
+    "status": "CLOSED",
+    "entry_time_utc": "2026-12-11T09:30:00+00:00",
+    "closed_at_utc": "2026-12-11T10:00:00+00:00",
+    "outcome": "LOSS",
+    "mfe_r": 0.961,
+    "mae_r": 1.099,
     "management": {
       "protect_at_r": 1.0,
       "partial_at_r": 2.0,
@@ -213485,11 +213485,11 @@
       "partial_reached_at_utc": null,
       "trail_reached_at_utc": null,
       "raw_loss_after_protect": false,
-      "raw_realized_r": null
+      "raw_realized_r": -1.0
     },
     "checkpoints_r": {
-      "1h": null,
-      "4h": null,
+      "1h": -1.768,
+      "4h": -2.203,
       "24h": null
     },
     "correlation_suppressed": false,
@@ -213514,9 +213514,9 @@
     "selector": {
       "target_r": 2.0,
       "tp1": 0.22905000000000003,
-      "status": "PENDING_ENTRY",
-      "outcome": null,
-      "closed_at_utc": null
+      "status": "CLOSED",
+      "outcome": "LOSS",
+      "closed_at_utc": "2026-12-11T13:00:00+00:00"
     },
     "position_plan": null,
     "stop_loss": 0.2421,
@@ -213533,6 +213533,72 @@
       "rr_1_5_plus": false,
       "participation_aligned": false,
       "market_context_aligned": true
+    },
+    "status": "CLOSED",
+    "entry_time_utc": "2026-12-11T09:30:00+00:00",
+    "closed_at_utc": "2026-12-11T13:00:00+00:00",
+    "outcome": "LOSS",
+    "mfe_r": 0.402,
+    "mae_r": 1.092,
+    "management": {
+      "protect_at_r": 1.0,
+      "partial_at_r": 2.0,
+      "trail_at_r": 2.0,
+      "protect_reached": false,
+      "partial_reached": false,
+      "trail_reached": false,
+      "protect_reached_at_utc": null,
+      "partial_reached_at_utc": null,
+      "trail_reached_at_utc": null,
+      "raw_loss_after_protect": false,
+      "raw_realized_r": -1.0
+    },
+    "checkpoints_r": {
+      "1h": -0.241,
+      "4h": -1.138,
+      "24h": null
+    },
+    "correlation_suppressed": false,
+    "top_pick_history": []
+  },
+  {
+    "signal_id": "APE_USDT|long|0.0506|0.0517|0.048",
+    "created_at_utc": "2026-12-11T18:01:05.506116+00:00",
+    "symbol": "APE_USDT",
+    "direction": "long",
+    "bucket": "DEVELOPING",
+    "score": 84,
+    "quality_score": 84,
+    "execution_score": 70,
+    "entry_distance_atr": 0.7433628318584037,
+    "entry_lower": 0.0506,
+    "entry_upper": 0.0517,
+    "entry_source": "demand",
+    "entry_selection_score": 60.546,
+    "selector_score": 64.69,
+    "top_pick_rank": null,
+    "selector": {
+      "target_r": 2.0,
+      "tp1": 0.057450000000000015,
+      "status": "PENDING_ENTRY",
+      "outcome": null,
+      "closed_at_utc": null
+    },
+    "position_plan": null,
+    "stop_loss": 0.047999999999999994,
+    "tp1": 0.0554,
+    "first_target_rr": 1.3492063492063453,
+    "features": {
+      "confirmed": true,
+      "displacement": true,
+      "structure": true,
+      "retest": true,
+      "sweep": true,
+      "mtf_aligned": true,
+      "zone_a_or_better": true,
+      "rr_1_5_plus": false,
+      "participation_aligned": true,
+      "market_context_aligned": false
     },
     "status": "PENDING_ENTRY",
     "entry_time_utc": null,
