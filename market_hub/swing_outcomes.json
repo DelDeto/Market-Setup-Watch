@@ -11928,10 +11928,10 @@
       "target_total_r": 3.28,
       "projected_account_profit_pct": 1.8
     },
-    "status": "ACTIVE",
-    "outcome": null,
+    "status": "CLOSED",
+    "outcome": "BE",
     "entry_time_utc": "2026-12-11T10:00:00+00:00",
-    "closed_at_utc": null,
+    "closed_at_utc": "2026-12-12T19:00:00+00:00",
     "tp1_hit": false,
     "tp1_hit_at_utc": null,
     "tp2_hit": false,
@@ -11940,7 +11940,7 @@
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
     "mfe_r": 1.29,
-    "mae_r": -0.016,
+    "mae_r": -1.657,
     "promotion_history": [
       {
         "at_utc": "2026-12-11T01:58:03.501592+00:00",
@@ -12135,12 +12135,12 @@
     "closed_at_utc": null,
     "tp1_hit": true,
     "tp1_hit_at_utc": "2026-12-12T07:00:00+00:00",
-    "tp2_hit": false,
-    "tp2_hit_at_utc": null,
+    "tp2_hit": true,
+    "tp2_hit_at_utc": "2026-12-12T18:00:00+00:00",
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
-    "mfe_r": 3.385,
+    "mfe_r": 5.525,
     "mae_r": -0.046,
     "promotion_history": [
       {
@@ -12294,6 +12294,55 @@
         "at_utc": "2026-12-12T02:54:22.525554+00:00",
         "rank": 1,
         "score": 80.82
+      }
+    ]
+  },
+  {
+    "signal_id": "ADA_USDT|short|2026-12-13T01:32:15.977925+00:00",
+    "created_at_utc": "2026-12-13T01:32:15.977925+00:00",
+    "symbol": "ADA_USDT",
+    "direction": "short",
+    "rank": 1,
+    "score": 80.0,
+    "grade": "A",
+    "entry_lower": 0.1243,
+    "entry_upper": 0.1261,
+    "entry_source": "1H supply",
+    "stop_loss": 0.12623499999999999,
+    "tp1": 0.12312999999999996,
+    "tp2": 0.12105999999999995,
+    "runner_target": 0.10641999999999997,
+    "runner_move_pct": 15.0,
+    "position_plan": {
+      "base_risk_pct": 0.65,
+      "size_label": "FULL",
+      "risk_modifier": 1.0,
+      "recommended_risk_pct": 0.65,
+      "notional_equity_multiple": 0.786,
+      "tp1_close_fraction": 0.35,
+      "tp2_close_fraction": 0.35,
+      "runner_fraction": 0.3,
+      "target_total_r": 7.543,
+      "projected_account_profit_pct": 4.9
+    },
+    "status": "PENDING_ENTRY",
+    "outcome": null,
+    "entry_time_utc": null,
+    "closed_at_utc": null,
+    "tp1_hit": false,
+    "tp1_hit_at_utc": null,
+    "tp2_hit": false,
+    "tp2_hit_at_utc": null,
+    "runner_hit": false,
+    "runner_hit_at_utc": null,
+    "protect_1r_hit": false,
+    "mfe_r": null,
+    "mae_r": null,
+    "promotion_history": [
+      {
+        "at_utc": "2026-12-13T01:32:15.977925+00:00",
+        "rank": 1,
+        "score": 80.0
       }
     ]
   }
