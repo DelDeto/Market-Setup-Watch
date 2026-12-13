@@ -12227,10 +12227,10 @@
       "target_total_r": 11.827,
       "projected_account_profit_pct": 3.55
     },
-    "status": "PENDING_ENTRY",
-    "outcome": null,
+    "status": "EXPIRED",
+    "outcome": "EXPIRED",
     "entry_time_utc": null,
-    "closed_at_utc": null,
+    "closed_at_utc": "2026-12-13T23:10:06.038845+00:00",
     "tp1_hit": false,
     "tp1_hit_at_utc": null,
     "tp2_hit": false,
@@ -12287,7 +12287,7 @@
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
-    "mfe_r": 2.764,
+    "mfe_r": 2.856,
     "mae_r": -0.636,
     "promotion_history": [
       {
@@ -12336,13 +12336,62 @@
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
-    "mfe_r": 2.126,
+    "mfe_r": 2.705,
     "mae_r": -0.58,
     "promotion_history": [
       {
         "at_utc": "2026-12-13T01:32:15.977925+00:00",
         "rank": 1,
         "score": 80.0
+      }
+    ]
+  },
+  {
+    "signal_id": "ETC_USDT|long|2026-12-13T23:02:28.161484+00:00",
+    "created_at_utc": "2026-12-13T23:02:28.161484+00:00",
+    "symbol": "ETC_USDT",
+    "direction": "long",
+    "rank": 1,
+    "score": 84.84,
+    "grade": "A",
+    "entry_lower": 4.812,
+    "entry_upper": 4.903,
+    "entry_source": "1H demand",
+    "stop_loss": 4.792853571428572,
+    "tp1": 4.986792857142856,
+    "tp2": 5.1160857142857115,
+    "runner_target": 5.586124999999999,
+    "runner_move_pct": 15.0,
+    "position_plan": {
+      "base_risk_pct": 0.65,
+      "size_label": "FULL",
+      "risk_modifier": 1.0,
+      "recommended_risk_pct": 0.65,
+      "notional_equity_multiple": 0.488,
+      "tp1_close_fraction": 0.35,
+      "tp2_close_fraction": 0.35,
+      "runner_fraction": 0.3,
+      "target_total_r": 5.481,
+      "projected_account_profit_pct": 3.56
+    },
+    "status": "PENDING_ENTRY",
+    "outcome": null,
+    "entry_time_utc": null,
+    "closed_at_utc": null,
+    "tp1_hit": false,
+    "tp1_hit_at_utc": null,
+    "tp2_hit": false,
+    "tp2_hit_at_utc": null,
+    "runner_hit": false,
+    "runner_hit_at_utc": null,
+    "protect_1r_hit": false,
+    "mfe_r": null,
+    "mae_r": null,
+    "promotion_history": [
+      {
+        "at_utc": "2026-12-13T23:02:28.161484+00:00",
+        "rank": 1,
+        "score": 84.84
       }
     ]
   }
