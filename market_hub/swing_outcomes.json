@@ -11890,7 +11890,7 @@
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
-    "mfe_r": 2.589,
+    "mfe_r": 3.077,
     "mae_r": -0.281,
     "promotion_history": [
       {
@@ -12037,12 +12037,12 @@
     "closed_at_utc": null,
     "tp1_hit": true,
     "tp1_hit_at_utc": "2026-12-11T14:00:00+00:00",
-    "tp2_hit": false,
-    "tp2_hit_at_utc": null,
+    "tp2_hit": true,
+    "tp2_hit_at_utc": "2026-12-16T14:00:00+00:00",
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
-    "mfe_r": 3.736,
+    "mfe_r": 4.229,
     "mae_r": -0.861,
     "promotion_history": [
       {
@@ -12287,7 +12287,7 @@
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
-    "mfe_r": 6.348,
+    "mfe_r": 6.996,
     "mae_r": -0.636,
     "promotion_history": [
       {
@@ -12634,8 +12634,8 @@
     "tp2_hit_at_utc": null,
     "runner_hit": false,
     "runner_hit_at_utc": null,
-    "protect_1r_hit": false,
-    "mfe_r": 0.89,
+    "protect_1r_hit": true,
+    "mfe_r": 1.51,
     "mae_r": -0.597,
     "promotion_history": [
       {
@@ -12673,18 +12673,18 @@
       "target_total_r": 6.258,
       "projected_account_profit_pct": 3.44
     },
-    "status": "ACTIVE",
+    "status": "CLOSED",
     "outcome": "WIN",
     "entry_time_utc": "2026-12-15T11:00:00+00:00",
-    "closed_at_utc": null,
+    "closed_at_utc": "2026-12-16T09:00:00+00:00",
     "tp1_hit": true,
     "tp1_hit_at_utc": "2026-12-15T11:00:00+00:00",
     "tp2_hit": true,
     "tp2_hit_at_utc": "2026-12-15T12:00:00+00:00",
-    "runner_hit": false,
-    "runner_hit_at_utc": null,
+    "runner_hit": true,
+    "runner_hit_at_utc": "2026-12-16T09:00:00+00:00",
     "protect_1r_hit": true,
-    "mfe_r": 12.328,
+    "mfe_r": 14.427,
     "mae_r": 0.521,
     "promotion_history": [
       {
@@ -12733,7 +12733,7 @@
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
-    "mfe_r": 1.918,
+    "mfe_r": 1.975,
     "mae_r": -0.564,
     "promotion_history": [
       {
@@ -12772,18 +12772,18 @@
       "projected_account_profit_pct": 2.54
     },
     "status": "ACTIVE",
-    "outcome": null,
+    "outcome": "WIN",
     "entry_time_utc": "2026-12-16T07:00:00+00:00",
     "closed_at_utc": null,
-    "tp1_hit": false,
-    "tp1_hit_at_utc": null,
+    "tp1_hit": true,
+    "tp1_hit_at_utc": "2026-12-16T14:00:00+00:00",
     "tp2_hit": false,
     "tp2_hit_at_utc": null,
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
-    "mfe_r": 1.086,
-    "mae_r": 0.478,
+    "mfe_r": 2.093,
+    "mae_r": -0.026,
     "promotion_history": [
       {
         "at_utc": "2026-12-15T23:53:31.353165+00:00",
@@ -12832,7 +12832,7 @@
     "runner_hit_at_utc": null,
     "protect_1r_hit": false,
     "mfe_r": 0.67,
-    "mae_r": -0.679,
+    "mae_r": -0.988,
     "promotion_history": [
       {
         "at_utc": "2026-12-15T23:53:31.353165+00:00",
@@ -12887,6 +12887,153 @@
         "at_utc": "2026-12-15T23:53:31.353165+00:00",
         "rank": 3,
         "score": 78.69
+      }
+    ]
+  },
+  {
+    "signal_id": "XPL_USDT|short|2026-12-16T14:55:36.167597+00:00",
+    "created_at_utc": "2026-12-16T14:55:36.167597+00:00",
+    "symbol": "XPL_USDT",
+    "direction": "short",
+    "rank": 1,
+    "score": 80.8,
+    "grade": "A",
+    "entry_lower": 0.02374,
+    "entry_upper": 0.02438,
+    "entry_source": "1H supply",
+    "stop_loss": 0.024432392857142857,
+    "tp1": 0.02331521428571428,
+    "tp2": 0.02257042857142856,
+    "runner_target": 0.020450999999999997,
+    "runner_move_pct": 15.0,
+    "position_plan": {
+      "base_risk_pct": 0.65,
+      "size_label": "FULL",
+      "risk_modifier": 1.0,
+      "recommended_risk_pct": 0.65,
+      "notional_equity_multiple": 0.42,
+      "tp1_close_fraction": 0.35,
+      "tp2_close_fraction": 0.35,
+      "runner_fraction": 0.3,
+      "target_total_r": 5.007,
+      "projected_account_profit_pct": 3.25
+    },
+    "status": "PENDING_ENTRY",
+    "outcome": null,
+    "entry_time_utc": null,
+    "closed_at_utc": null,
+    "tp1_hit": false,
+    "tp1_hit_at_utc": null,
+    "tp2_hit": false,
+    "tp2_hit_at_utc": null,
+    "runner_hit": false,
+    "runner_hit_at_utc": null,
+    "protect_1r_hit": false,
+    "mfe_r": null,
+    "mae_r": null,
+    "promotion_history": [
+      {
+        "at_utc": "2026-12-16T14:55:36.167597+00:00",
+        "rank": 1,
+        "score": 80.8
+      }
+    ]
+  },
+  {
+    "signal_id": "MUBARAK_USDT|long|2026-12-16T14:55:36.167597+00:00",
+    "created_at_utc": "2026-12-16T14:55:36.167597+00:00",
+    "symbol": "MUBARAK_USDT",
+    "direction": "long",
+    "rank": 2,
+    "score": 79.77,
+    "grade": "A",
+    "entry_lower": 0.0262,
+    "entry_upper": 0.02651,
+    "entry_source": "1H demand",
+    "stop_loss": 0.026121250000000002,
+    "tp1": 0.026822499999999996,
+    "tp2": 0.02728999999999999,
+    "runner_target": 0.03030825,
+    "runner_move_pct": 15.0,
+    "position_plan": {
+      "base_risk_pct": 0.65,
+      "size_label": "FULL",
+      "risk_modifier": 1.0,
+      "recommended_risk_pct": 0.55,
+      "notional_equity_multiple": 0.62,
+      "tp1_close_fraction": 0.35,
+      "tp2_close_fraction": 0.35,
+      "runner_fraction": 0.3,
+      "target_total_r": 7.174,
+      "projected_account_profit_pct": 3.95
+    },
+    "status": "PENDING_ENTRY",
+    "outcome": null,
+    "entry_time_utc": null,
+    "closed_at_utc": null,
+    "tp1_hit": false,
+    "tp1_hit_at_utc": null,
+    "tp2_hit": false,
+    "tp2_hit_at_utc": null,
+    "runner_hit": false,
+    "runner_hit_at_utc": null,
+    "protect_1r_hit": false,
+    "mfe_r": null,
+    "mae_r": null,
+    "promotion_history": [
+      {
+        "at_utc": "2026-12-16T14:55:36.167597+00:00",
+        "rank": 2,
+        "score": 79.77
+      }
+    ]
+  },
+  {
+    "signal_id": "XLM_USDT|short|2026-12-16T14:55:36.167597+00:00",
+    "created_at_utc": "2026-12-16T14:55:36.167597+00:00",
+    "symbol": "XLM_USDT",
+    "direction": "short",
+    "rank": 3,
+    "score": 78.95,
+    "grade": "A",
+    "entry_lower": 0.11463,
+    "entry_upper": 0.11572,
+    "entry_source": "1H supply",
+    "stop_loss": 0.11660324999999999,
+    "tp1": 0.11231850000000002,
+    "tp2": 0.10946200000000003,
+    "runner_target": 0.09789874999999999,
+    "runner_move_pct": 15.0,
+    "position_plan": {
+      "base_risk_pct": 0.65,
+      "size_label": "FULL",
+      "risk_modifier": 1.0,
+      "recommended_risk_pct": 0.3,
+      "notional_equity_multiple": 0.242,
+      "tp1_close_fraction": 0.35,
+      "tp2_close_fraction": 0.35,
+      "runner_fraction": 0.3,
+      "target_total_r": 5.729,
+      "projected_account_profit_pct": 1.72
+    },
+    "status": "PENDING_ENTRY",
+    "outcome": null,
+    "entry_time_utc": null,
+    "closed_at_utc": null,
+    "tp1_hit": false,
+    "tp1_hit_at_utc": null,
+    "tp2_hit": false,
+    "tp2_hit_at_utc": null,
+    "runner_hit": false,
+    "runner_hit_at_utc": null,
+    "protect_1r_hit": false,
+    "mfe_r": null,
+    "mae_r": null,
+    "promotion_history": [
+      {
+        "at_utc": "2026-12-16T14:55:36.167597+00:00",
+        "rank": 3,
+        "score": 78.95
       }
     ]
   }
