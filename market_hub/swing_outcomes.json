@@ -12434,7 +12434,7 @@
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
-    "mfe_r": 8.432,
+    "mfe_r": 9.463,
     "mae_r": -0.084,
     "promotion_history": [
       {
@@ -12570,10 +12570,10 @@
       "target_total_r": 7.097,
       "projected_account_profit_pct": 2.13
     },
-    "status": "ACTIVE",
-    "outcome": null,
+    "status": "CLOSED",
+    "outcome": "BE",
     "entry_time_utc": "2026-12-16T18:00:00+00:00",
-    "closed_at_utc": null,
+    "closed_at_utc": "2026-12-16T20:00:00+00:00",
     "tp1_hit": false,
     "tp1_hit_at_utc": null,
     "tp2_hit": false,
@@ -12582,7 +12582,7 @@
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
     "mfe_r": 1.719,
-    "mae_r": -0.763,
+    "mae_r": -2.004,
     "promotion_history": [
       {
         "at_utc": "2026-12-15T03:43:37.598549+00:00",
@@ -13039,6 +13039,11 @@
         "at_utc": "2026-12-16T20:24:04.000336+00:00",
         "rank": 2,
         "score": 81.56
+      },
+      {
+        "at_utc": "2026-12-17T00:40:49.163652+00:00",
+        "rank": 1,
+        "score": 81.4
       }
     ]
   },
@@ -13070,9 +13075,9 @@
       "target_total_r": 7.139,
       "projected_account_profit_pct": 4.64
     },
-    "status": "PENDING_ENTRY",
+    "status": "ACTIVE",
     "outcome": null,
-    "entry_time_utc": null,
+    "entry_time_utc": "2026-12-16T23:00:00+00:00",
     "closed_at_utc": null,
     "tp1_hit": false,
     "tp1_hit_at_utc": null,
@@ -13080,9 +13085,9 @@
     "tp2_hit_at_utc": null,
     "runner_hit": false,
     "runner_hit_at_utc": null,
-    "protect_1r_hit": false,
-    "mfe_r": null,
-    "mae_r": null,
+    "protect_1r_hit": true,
+    "mfe_r": 1.487,
+    "mae_r": 0.079,
     "promotion_history": [
       {
         "at_utc": "2026-12-16T20:24:04.000336+00:00",
@@ -13119,9 +13124,9 @@
       "target_total_r": 6.586,
       "projected_account_profit_pct": 1.98
     },
-    "status": "PENDING_ENTRY",
+    "status": "ACTIVE",
     "outcome": null,
-    "entry_time_utc": null,
+    "entry_time_utc": "2026-12-16T21:00:00+00:00",
     "closed_at_utc": null,
     "tp1_hit": false,
     "tp1_hit_at_utc": null,
@@ -13129,9 +13134,9 @@
     "tp2_hit_at_utc": null,
     "runner_hit": false,
     "runner_hit_at_utc": null,
-    "protect_1r_hit": false,
-    "mfe_r": null,
-    "mae_r": null,
+    "protect_1r_hit": true,
+    "mfe_r": 1.346,
+    "mae_r": -0.452,
     "promotion_history": [
       {
         "at_utc": "2026-12-16T20:24:04.000336+00:00",
