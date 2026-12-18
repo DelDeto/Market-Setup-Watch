@@ -13233,7 +13233,7 @@
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": false,
-    "mfe_r": 0.691,
+    "mfe_r": 0.899,
     "mae_r": 0.056,
     "promotion_history": [
       {
@@ -13271,9 +13271,9 @@
       "target_total_r": 3.075,
       "projected_account_profit_pct": 2.0
     },
-    "status": "PENDING_ENTRY",
+    "status": "ACTIVE",
     "outcome": null,
-    "entry_time_utc": null,
+    "entry_time_utc": "2026-12-18T16:00:00+00:00",
     "closed_at_utc": null,
     "tp1_hit": false,
     "tp1_hit_at_utc": null,
@@ -13282,8 +13282,8 @@
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": false,
-    "mfe_r": null,
-    "mae_r": null,
+    "mfe_r": 0.314,
+    "mae_r": -0.218,
     "promotion_history": [
       {
         "at_utc": "2026-12-18T11:05:32.609584+00:00",
@@ -13387,6 +13387,109 @@
         "at_utc": "2026-12-18T16:49:12.792692+00:00",
         "rank": 2,
         "score": 78.62
+      },
+      {
+        "at_utc": "2026-12-18T21:01:48.520860+00:00",
+        "rank": 2,
+        "score": 79.4
+      }
+    ]
+  },
+  {
+    "signal_id": "ALGO_USDT|long|2026-12-18T21:01:48.520860+00:00",
+    "created_at_utc": "2026-12-18T21:01:48.520860+00:00",
+    "symbol": "ALGO_USDT",
+    "direction": "long",
+    "rank": 1,
+    "score": 81.03,
+    "grade": "A",
+    "entry_lower": 0.1001,
+    "entry_upper": 0.10233,
+    "entry_source": "1H demand",
+    "stop_loss": 0.09976314285714286,
+    "tp1": 0.10411871428571429,
+    "tp2": 0.10702242857142857,
+    "runner_target": 0.11639725,
+    "runner_move_pct": 15.0,
+    "position_plan": {
+      "base_risk_pct": 0.65,
+      "size_label": "FULL",
+      "risk_modifier": 1.0,
+      "recommended_risk_pct": 0.65,
+      "notional_equity_multiple": 0.453,
+      "tp1_close_fraction": 0.35,
+      "tp2_close_fraction": 0.35,
+      "runner_fraction": 0.3,
+      "target_total_r": 5.237,
+      "projected_account_profit_pct": 3.4
+    },
+    "status": "PENDING_ENTRY",
+    "outcome": null,
+    "entry_time_utc": null,
+    "closed_at_utc": null,
+    "tp1_hit": false,
+    "tp1_hit_at_utc": null,
+    "tp2_hit": false,
+    "tp2_hit_at_utc": null,
+    "runner_hit": false,
+    "runner_hit_at_utc": null,
+    "protect_1r_hit": false,
+    "mfe_r": null,
+    "mae_r": null,
+    "promotion_history": [
+      {
+        "at_utc": "2026-12-18T21:01:48.520860+00:00",
+        "rank": 1,
+        "score": 81.03
+      }
+    ]
+  },
+  {
+    "signal_id": "EIGEN_USDT|long|2026-12-18T21:01:48.520860+00:00",
+    "created_at_utc": "2026-12-18T21:01:48.520860+00:00",
+    "symbol": "EIGEN_USDT",
+    "direction": "long",
+    "rank": 3,
+    "score": 79.25,
+    "grade": "A",
+    "entry_lower": 0.07304,
+    "entry_upper": 0.07485,
+    "entry_source": "1H demand",
+    "stop_loss": 0.07258657142857142,
+    "tp1": 0.07666185714285716,
+    "tp2": 0.07937871428571432,
+    "runner_target": 0.08503675,
+    "runner_move_pct": 15.0,
+    "position_plan": {
+      "base_risk_pct": 0.65,
+      "size_label": "FULL",
+      "risk_modifier": 1.0,
+      "recommended_risk_pct": 0.3,
+      "notional_equity_multiple": 0.163,
+      "tp1_close_fraction": 0.35,
+      "tp2_close_fraction": 0.35,
+      "runner_fraction": 0.3,
+      "target_total_r": 4.55,
+      "projected_account_profit_pct": 1.36
+    },
+    "status": "PENDING_ENTRY",
+    "outcome": null,
+    "entry_time_utc": null,
+    "closed_at_utc": null,
+    "tp1_hit": false,
+    "tp1_hit_at_utc": null,
+    "tp2_hit": false,
+    "tp2_hit_at_utc": null,
+    "runner_hit": false,
+    "runner_hit_at_utc": null,
+    "protect_1r_hit": false,
+    "mfe_r": null,
+    "mae_r": null,
+    "promotion_history": [
+      {
+        "at_utc": "2026-12-18T21:01:48.520860+00:00",
+        "rank": 3,
+        "score": 79.25
       }
     ]
   }
