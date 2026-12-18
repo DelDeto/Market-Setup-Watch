@@ -13233,13 +13233,62 @@
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": false,
-    "mfe_r": 0.284,
-    "mae_r": 0.061,
+    "mfe_r": 0.457,
+    "mae_r": 0.056,
     "promotion_history": [
       {
         "at_utc": "2026-12-17T23:56:10.262828+00:00",
         "rank": 1,
         "score": 79.03
+      }
+    ]
+  },
+  {
+    "signal_id": "BCH_USDT|short|2026-12-18T11:05:32.609584+00:00",
+    "created_at_utc": "2026-12-18T11:05:32.609584+00:00",
+    "symbol": "BCH_USDT",
+    "direction": "short",
+    "rank": 1,
+    "score": 84.72,
+    "grade": "A",
+    "entry_lower": 177.77,
+    "entry_upper": 178.27,
+    "entry_source": "1H supply",
+    "stop_loss": 186.23596428571426,
+    "tp1": 161.5880714285715,
+    "tp2": 145.156142857143,
+    "runner_target": 151.317,
+    "runner_move_pct": 15.0,
+    "position_plan": {
+      "base_risk_pct": 0.65,
+      "size_label": "FULL",
+      "risk_modifier": 1.0,
+      "recommended_risk_pct": 0.65,
+      "notional_equity_multiple": 0.141,
+      "tp1_close_fraction": 0.35,
+      "tp2_close_fraction": 0.35,
+      "runner_fraction": 0.3,
+      "target_total_r": 3.075,
+      "projected_account_profit_pct": 2.0
+    },
+    "status": "PENDING_ENTRY",
+    "outcome": null,
+    "entry_time_utc": null,
+    "closed_at_utc": null,
+    "tp1_hit": false,
+    "tp1_hit_at_utc": null,
+    "tp2_hit": false,
+    "tp2_hit_at_utc": null,
+    "runner_hit": false,
+    "runner_hit_at_utc": null,
+    "protect_1r_hit": false,
+    "mfe_r": null,
+    "mae_r": null,
+    "promotion_history": [
+      {
+        "at_utc": "2026-12-18T11:05:32.609584+00:00",
+        "rank": 1,
+        "score": 84.72
       }
     ]
   }
