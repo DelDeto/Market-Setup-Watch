@@ -11879,10 +11879,10 @@
       "target_total_r": 3.248,
       "projected_account_profit_pct": 2.11
     },
-    "status": "ACTIVE",
+    "status": "CLOSED",
     "outcome": "WIN",
     "entry_time_utc": "2026-12-11T17:00:00+00:00",
-    "closed_at_utc": null,
+    "closed_at_utc": "2026-12-19T01:00:00+00:00",
     "tp1_hit": true,
     "tp1_hit_at_utc": "2026-12-15T04:00:00+00:00",
     "tp2_hit": false,
@@ -11891,7 +11891,7 @@
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
     "mfe_r": 3.169,
-    "mae_r": -0.766,
+    "mae_r": -1.189,
     "promotion_history": [
       {
         "at_utc": "2026-12-11T01:58:03.501592+00:00",
@@ -13271,10 +13271,10 @@
       "target_total_r": 3.075,
       "projected_account_profit_pct": 2.0
     },
-    "status": "ACTIVE",
-    "outcome": null,
+    "status": "CLOSED",
+    "outcome": "LOSS",
     "entry_time_utc": "2026-12-18T16:00:00+00:00",
-    "closed_at_utc": null,
+    "closed_at_utc": "2026-12-19T03:00:00+00:00",
     "tp1_hit": false,
     "tp1_hit_at_utc": null,
     "tp2_hit": false,
@@ -13283,7 +13283,7 @@
     "runner_hit_at_utc": null,
     "protect_1r_hit": false,
     "mfe_r": 0.314,
-    "mae_r": -0.415,
+    "mae_r": -1.025,
     "promotion_history": [
       {
         "at_utc": "2026-12-18T11:05:32.609584+00:00",
@@ -13544,6 +13544,104 @@
         "at_utc": "2026-12-19T01:44:59.059652+00:00",
         "rank": 1,
         "score": 85.26
+      }
+    ]
+  },
+  {
+    "signal_id": "VIRTUAL_USDT|long|2026-12-19T07:04:43.148433+00:00",
+    "created_at_utc": "2026-12-19T07:04:43.148433+00:00",
+    "symbol": "VIRTUAL_USDT",
+    "direction": "long",
+    "rank": 1,
+    "score": 87.78,
+    "grade": "A",
+    "entry_lower": 0.3137,
+    "entry_upper": 0.3179,
+    "entry_source": "1H demand",
+    "stop_loss": 0.3049342857142857,
+    "tp1": 0.3375314285714285,
+    "tp2": 0.359262857142857,
+    "runner_target": 0.36316999999999994,
+    "runner_move_pct": 15.0,
+    "position_plan": {
+      "base_risk_pct": 0.65,
+      "size_label": "FULL",
+      "risk_modifier": 1.0,
+      "recommended_risk_pct": 0.65,
+      "notional_equity_multiple": 0.189,
+      "tp1_close_fraction": 0.35,
+      "tp2_close_fraction": 0.35,
+      "runner_fraction": 0.3,
+      "target_total_r": 3.408,
+      "projected_account_profit_pct": 2.22
+    },
+    "status": "PENDING_ENTRY",
+    "outcome": null,
+    "entry_time_utc": null,
+    "closed_at_utc": null,
+    "tp1_hit": false,
+    "tp1_hit_at_utc": null,
+    "tp2_hit": false,
+    "tp2_hit_at_utc": null,
+    "runner_hit": false,
+    "runner_hit_at_utc": null,
+    "protect_1r_hit": false,
+    "mfe_r": null,
+    "mae_r": null,
+    "promotion_history": [
+      {
+        "at_utc": "2026-12-19T07:04:43.148433+00:00",
+        "rank": 1,
+        "score": 87.78
+      }
+    ]
+  },
+  {
+    "signal_id": "PONS_USDT|long|2026-12-19T07:04:43.148433+00:00",
+    "created_at_utc": "2026-12-19T07:04:43.148433+00:00",
+    "symbol": "PONS_USDT",
+    "direction": "long",
+    "rank": 2,
+    "score": 78.89,
+    "grade": "A",
+    "entry_lower": 0.1396,
+    "entry_upper": 0.1436,
+    "entry_source": "1H demand",
+    "stop_loss": 0.13891535714285713,
+    "tp1": 0.14696928571428575,
+    "tp2": 0.1523385714285715,
+    "runner_target": 0.16283999999999998,
+    "runner_move_pct": 15.0,
+    "position_plan": {
+      "base_risk_pct": 0.65,
+      "size_label": "FULL",
+      "risk_modifier": 1.0,
+      "recommended_risk_pct": 0.55,
+      "notional_equity_multiple": 0.29,
+      "tp1_close_fraction": 0.35,
+      "tp2_close_fraction": 0.35,
+      "runner_fraction": 0.3,
+      "target_total_r": 4.474,
+      "projected_account_profit_pct": 2.46
+    },
+    "status": "PENDING_ENTRY",
+    "outcome": null,
+    "entry_time_utc": null,
+    "closed_at_utc": null,
+    "tp1_hit": false,
+    "tp1_hit_at_utc": null,
+    "tp2_hit": false,
+    "tp2_hit_at_utc": null,
+    "runner_hit": false,
+    "runner_hit_at_utc": null,
+    "protect_1r_hit": false,
+    "mfe_r": null,
+    "mae_r": null,
+    "promotion_history": [
+      {
+        "at_utc": "2026-12-19T07:04:43.148433+00:00",
+        "rank": 2,
+        "score": 78.89
       }
     ]
   }
