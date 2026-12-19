@@ -11891,7 +11891,7 @@
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
     "mfe_r": 3.169,
-    "mae_r": -0.281,
+    "mae_r": -0.766,
     "promotion_history": [
       {
         "at_utc": "2026-12-11T01:58:03.501592+00:00",
@@ -12031,10 +12031,10 @@
       "target_total_r": 5.016,
       "projected_account_profit_pct": 3.26
     },
-    "status": "ACTIVE",
+    "status": "CLOSED",
     "outcome": "WIN",
     "entry_time_utc": "2026-12-11T10:00:00+00:00",
-    "closed_at_utc": null,
+    "closed_at_utc": "2026-12-19T00:00:00+00:00",
     "tp1_hit": true,
     "tp1_hit_at_utc": "2026-12-11T14:00:00+00:00",
     "tp2_hit": true,
@@ -12043,7 +12043,7 @@
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
     "mfe_r": 5.56,
-    "mae_r": -0.861,
+    "mae_r": -1.98,
     "promotion_history": [
       {
         "at_utc": "2026-12-11T09:40:02.034283+00:00",
@@ -12624,10 +12624,10 @@
       "target_total_r": 3.018,
       "projected_account_profit_pct": 1.96
     },
-    "status": "ACTIVE",
+    "status": "CLOSED",
     "outcome": "WIN",
     "entry_time_utc": "2026-12-15T09:00:00+00:00",
-    "closed_at_utc": null,
+    "closed_at_utc": "2026-12-19T00:00:00+00:00",
     "tp1_hit": true,
     "tp1_hit_at_utc": "2026-12-16T15:00:00+00:00",
     "tp2_hit": false,
@@ -12636,7 +12636,7 @@
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
     "mfe_r": 2.165,
-    "mae_r": -0.597,
+    "mae_r": -1.136,
     "promotion_history": [
       {
         "at_utc": "2026-12-15T08:00:12.106921+00:00",
@@ -13283,7 +13283,7 @@
     "runner_hit_at_utc": null,
     "protect_1r_hit": false,
     "mfe_r": 0.314,
-    "mae_r": -0.218,
+    "mae_r": -0.415,
     "promotion_history": [
       {
         "at_utc": "2026-12-18T11:05:32.609584+00:00",
@@ -13441,6 +13441,11 @@
         "at_utc": "2026-12-18T21:01:48.520860+00:00",
         "rank": 1,
         "score": 81.03
+      },
+      {
+        "at_utc": "2026-12-19T01:44:59.059652+00:00",
+        "rank": 2,
+        "score": 80.03
       }
     ]
   },
@@ -13490,6 +13495,55 @@
         "at_utc": "2026-12-18T21:01:48.520860+00:00",
         "rank": 3,
         "score": 79.25
+      }
+    ]
+  },
+  {
+    "signal_id": "VVV_USDT|long|2026-12-19T01:44:59.059652+00:00",
+    "created_at_utc": "2026-12-19T01:44:59.059652+00:00",
+    "symbol": "VVV_USDT",
+    "direction": "long",
+    "rank": 1,
+    "score": 85.26,
+    "grade": "A",
+    "entry_lower": 27.294,
+    "entry_upper": 27.62,
+    "entry_source": "1H demand",
+    "stop_loss": 26.130475,
+    "tp1": 30.11005,
+    "tp2": 32.7631,
+    "runner_target": 31.57555,
+    "runner_move_pct": 15.0,
+    "position_plan": {
+      "base_risk_pct": 0.65,
+      "size_label": "FULL",
+      "risk_modifier": 1.0,
+      "recommended_risk_pct": 0.65,
+      "notional_equity_multiple": 0.135,
+      "tp1_close_fraction": 0.35,
+      "tp2_close_fraction": 0.35,
+      "runner_fraction": 0.3,
+      "target_total_r": 3.031,
+      "projected_account_profit_pct": 1.97
+    },
+    "status": "PENDING_ENTRY",
+    "outcome": null,
+    "entry_time_utc": null,
+    "closed_at_utc": null,
+    "tp1_hit": false,
+    "tp1_hit_at_utc": null,
+    "tp2_hit": false,
+    "tp2_hit_at_utc": null,
+    "runner_hit": false,
+    "runner_hit_at_utc": null,
+    "protect_1r_hit": false,
+    "mfe_r": null,
+    "mae_r": null,
+    "promotion_history": [
+      {
+        "at_utc": "2026-12-19T01:44:59.059652+00:00",
+        "rank": 1,
+        "score": 85.26
       }
     ]
   }
