@@ -1,66 +1,66 @@
 {
   "active": true,
-  "closed_samples": 3042,
-  "baseline_win_rate": 0.373767258382643,
+  "closed_samples": 3050,
+  "baseline_win_rate": 0.37344262295081965,
   "feature_adjustments": {
     "confirmed": {
-      "samples": 1174,
-      "win_rate": 0.368824531516184,
-      "delta_vs_baseline": -0.004942726866459024,
+      "samples": 1178,
+      "win_rate": 0.3684210526315789,
+      "delta_vs_baseline": -0.00502157031924072,
       "points": 0
     },
     "displacement": {
-      "samples": 2993,
-      "win_rate": 0.3728700300701637,
-      "delta_vs_baseline": -0.0008972283124792924,
+      "samples": 3001,
+      "win_rate": 0.372542485838054,
+      "delta_vs_baseline": -0.0009001371127656532,
       "points": 0
     },
     "structure": {
-      "samples": 3039,
-      "win_rate": 0.3738071734123067,
-      "delta_vs_baseline": 3.9915029663661894e-05,
+      "samples": 3047,
+      "win_rate": 0.3734821135543157,
+      "delta_vs_baseline": 3.9490603496061816e-05,
       "points": 0
     },
     "retest": {
-      "samples": 2241,
-      "win_rate": 0.36412315930388217,
-      "delta_vs_baseline": -0.009644099078760848,
+      "samples": 2247,
+      "win_rate": 0.36404094348019583,
+      "delta_vs_baseline": -0.009401679470623814,
       "points": 0
     },
     "sweep": {
-      "samples": 1332,
-      "win_rate": 0.3963963963963964,
-      "delta_vs_baseline": 0.02262913801375338,
+      "samples": 1337,
+      "win_rate": 0.3949139865370232,
+      "delta_vs_baseline": 0.02147136358620355,
       "points": 0
     },
     "mtf_aligned": {
-      "samples": 2185,
-      "win_rate": 0.37803203661327234,
-      "delta_vs_baseline": 0.004264778230629318,
+      "samples": 2193,
+      "win_rate": 0.37756497948016415,
+      "delta_vs_baseline": 0.004122356529344506,
       "points": 0
     },
     "zone_a_or_better": {
-      "samples": 3007,
-      "win_rate": 0.3751247090123046,
-      "delta_vs_baseline": 0.001357450629661583,
+      "samples": 3015,
+      "win_rate": 0.3747927031509121,
+      "delta_vs_baseline": 0.0013500802000924739,
       "points": 0
     },
     "rr_1_5_plus": {
-      "samples": 2529,
-      "win_rate": 0.3483590351917754,
-      "delta_vs_baseline": -0.025408223190867607,
+      "samples": 2537,
+      "win_rate": 0.34804887662593614,
+      "delta_vs_baseline": -0.025393746324883504,
       "points": 0
     },
     "participation_aligned": {
-      "samples": 1122,
-      "win_rate": 0.4028520499108734,
-      "delta_vs_baseline": 0.029084791528230403,
+      "samples": 1124,
+      "win_rate": 0.40213523131672596,
+      "delta_vs_baseline": 0.028692608365906314,
       "points": 0
     },
     "market_context_aligned": {
-      "samples": 1037,
-      "win_rate": 0.35776277724204436,
-      "delta_vs_baseline": -0.01600448114059866,
+      "samples": 1044,
+      "win_rate": 0.3563218390804598,
+      "delta_vs_baseline": -0.017120783870359868,
       "points": 0
     }
   }
