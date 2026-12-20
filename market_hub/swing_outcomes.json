@@ -13320,9 +13320,9 @@
       "target_total_r": 4.433,
       "projected_account_profit_pct": 2.88
     },
-    "status": "PENDING_ENTRY",
+    "status": "ACTIVE",
     "outcome": null,
-    "entry_time_utc": null,
+    "entry_time_utc": "2026-12-20T14:00:00+00:00",
     "closed_at_utc": null,
     "tp1_hit": false,
     "tp1_hit_at_utc": null,
@@ -13330,9 +13330,9 @@
     "tp2_hit_at_utc": null,
     "runner_hit": false,
     "runner_hit_at_utc": null,
-    "protect_1r_hit": false,
-    "mfe_r": null,
-    "mae_r": null,
+    "protect_1r_hit": true,
+    "mfe_r": 1.749,
+    "mae_r": 0.384,
     "promotion_history": [
       {
         "at_utc": "2026-12-18T16:49:12.792692+00:00",
@@ -13602,7 +13602,7 @@
     "runner_hit_at_utc": null,
     "protect_1r_hit": false,
     "mfe_r": 0.911,
-    "mae_r": -0.598,
+    "mae_r": -0.93,
     "promotion_history": [
       {
         "at_utc": "2026-12-19T07:04:43.148433+00:00",
@@ -13667,6 +13667,11 @@
         "at_utc": "2026-12-20T13:10:37.381844+00:00",
         "rank": 1,
         "score": 89.25
+      },
+      {
+        "at_utc": "2026-12-20T17:49:19.722210+00:00",
+        "rank": 1,
+        "score": 92.36
       }
     ]
   },
@@ -13698,10 +13703,10 @@
       "target_total_r": 3.105,
       "projected_account_profit_pct": 1.71
     },
-    "status": "ACTIVE",
-    "outcome": null,
+    "status": "CLOSED",
+    "outcome": "LOSS",
     "entry_time_utc": "2026-12-19T14:00:00+00:00",
-    "closed_at_utc": null,
+    "closed_at_utc": "2026-12-20T14:00:00+00:00",
     "tp1_hit": false,
     "tp1_hit_at_utc": null,
     "tp2_hit": false,
@@ -13710,7 +13715,7 @@
     "runner_hit_at_utc": null,
     "protect_1r_hit": false,
     "mfe_r": 0.148,
-    "mae_r": -0.915,
+    "mae_r": -1.134,
     "promotion_history": [
       {
         "at_utc": "2026-12-19T13:08:06.574165+00:00",
@@ -13808,7 +13813,7 @@
     "runner_hit_at_utc": null,
     "protect_1r_hit": false,
     "mfe_r": 0.48,
-    "mae_r": -0.692,
+    "mae_r": -0.794,
     "promotion_history": [
       {
         "at_utc": "2026-12-20T04:09:36.937111+00:00",
@@ -13856,7 +13861,7 @@
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
-    "mfe_r": 1.117,
+    "mfe_r": 1.542,
     "mae_r": -0.775,
     "promotion_history": [
       {
