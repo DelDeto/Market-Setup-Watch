@@ -14601,12 +14601,12 @@
     "closed_at_utc": null,
     "tp1_hit": true,
     "tp1_hit_at_utc": "2026-12-24T18:00:00+00:00",
-    "tp2_hit": false,
-    "tp2_hit_at_utc": null,
+    "tp2_hit": true,
+    "tp2_hit_at_utc": "2026-12-25T04:00:00+00:00",
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
-    "mfe_r": 3.872,
+    "mfe_r": 4.778,
     "mae_r": -0.609,
     "promotion_history": [
       {
@@ -14752,14 +14752,63 @@
     "tp2_hit_at_utc": null,
     "runner_hit": false,
     "runner_hit_at_utc": null,
-    "protect_1r_hit": false,
-    "mfe_r": 0.718,
-    "mae_r": 0.021,
+    "protect_1r_hit": true,
+    "mfe_r": 1.243,
+    "mae_r": 0.009,
     "promotion_history": [
       {
         "at_utc": "2026-12-24T21:39:48.228213+00:00",
         "rank": 2,
         "score": 79.87
+      }
+    ]
+  },
+  {
+    "signal_id": "PUMPFUN_USDT|long|2026-12-25T06:25:48.157548+00:00",
+    "created_at_utc": "2026-12-25T06:25:48.157548+00:00",
+    "symbol": "PUMPFUN_USDT",
+    "direction": "long",
+    "rank": 1,
+    "score": 78.72,
+    "grade": "A",
+    "entry_lower": 0.003001,
+    "entry_upper": 0.00303,
+    "entry_source": "1H demand",
+    "stop_loss": 0.002990842857142857,
+    "tp1": 0.0030648142857142855,
+    "tp2": 0.003114128571428571,
+    "runner_target": 0.00376243935,
+    "runner_move_pct": 24.77,
+    "position_plan": {
+      "base_risk_pct": 0.65,
+      "size_label": "FULL",
+      "risk_modifier": 1.0,
+      "recommended_risk_pct": 0.65,
+      "notional_equity_multiple": 0.795,
+      "tp1_close_fraction": 0.35,
+      "tp2_close_fraction": 0.35,
+      "runner_fraction": 0.3,
+      "target_total_r": 11.188,
+      "projected_account_profit_pct": 7.27
+    },
+    "status": "PENDING_ENTRY",
+    "outcome": null,
+    "entry_time_utc": null,
+    "closed_at_utc": null,
+    "tp1_hit": false,
+    "tp1_hit_at_utc": null,
+    "tp2_hit": false,
+    "tp2_hit_at_utc": null,
+    "runner_hit": false,
+    "runner_hit_at_utc": null,
+    "protect_1r_hit": false,
+    "mfe_r": null,
+    "mae_r": null,
+    "promotion_history": [
+      {
+        "at_utc": "2026-12-25T06:25:48.157548+00:00",
+        "rank": 1,
+        "score": 78.72
       }
     ]
   }
