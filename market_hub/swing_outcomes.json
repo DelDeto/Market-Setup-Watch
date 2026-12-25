@@ -14558,7 +14558,7 @@
     "runner_hit_at_utc": null,
     "protect_1r_hit": false,
     "mfe_r": 0.9,
-    "mae_r": -0.361,
+    "mae_r": -0.808,
     "promotion_history": [
       {
         "at_utc": "2026-12-24T06:35:05.613266+00:00",
@@ -14606,7 +14606,7 @@
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
-    "mfe_r": 2.904,
+    "mfe_r": 3.872,
     "mae_r": -0.609,
     "promotion_history": [
       {
@@ -14742,9 +14742,9 @@
       "target_total_r": 5.048,
       "projected_account_profit_pct": 2.78
     },
-    "status": "PENDING_ENTRY",
+    "status": "ACTIVE",
     "outcome": null,
-    "entry_time_utc": null,
+    "entry_time_utc": "2026-12-25T01:00:00+00:00",
     "closed_at_utc": null,
     "tp1_hit": false,
     "tp1_hit_at_utc": null,
@@ -14753,8 +14753,8 @@
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": false,
-    "mfe_r": null,
-    "mae_r": null,
+    "mfe_r": 0.718,
+    "mae_r": 0.021,
     "promotion_history": [
       {
         "at_utc": "2026-12-24T21:39:48.228213+00:00",
