@@ -243121,7 +243121,7 @@
     "entry_time_utc": "2026-12-20T15:45:00+00:00",
     "closed_at_utc": null,
     "outcome": null,
-    "mfe_r": 0.836,
+    "mfe_r": 0.706,
     "mae_r": 0.841,
     "management": {
       "protect_at_r": 1.0,
@@ -260133,7 +260133,7 @@
     "entry_time_utc": "2026-12-24T18:00:00+00:00",
     "closed_at_utc": null,
     "outcome": null,
-    "mfe_r": 0.572,
+    "mfe_r": 0.638,
     "mae_r": 0.63,
     "management": {
       "protect_at_r": 1.0,
@@ -262187,7 +262187,7 @@
     "closed_at_utc": null,
     "outcome": null,
     "mfe_r": 0.423,
-    "mae_r": 0.788,
+    "mae_r": 0.923,
     "management": {
       "protect_at_r": 1.0,
       "partial_at_r": 2.0,
@@ -262360,7 +262360,7 @@
     "selector": {
       "target_r": 2.0,
       "tp1": 1.205345714285714,
-      "status": "PENDING_ENTRY",
+      "status": "ACTIVE",
       "outcome": null,
       "closed_at_utc": null
     },
@@ -262380,20 +262380,20 @@
       "participation_aligned": true,
       "market_context_aligned": false
     },
-    "status": "PENDING_ENTRY",
-    "entry_time_utc": null,
+    "status": "ACTIVE",
+    "entry_time_utc": "2026-12-25T16:30:00+00:00",
     "closed_at_utc": null,
     "outcome": null,
-    "mfe_r": null,
-    "mae_r": null,
+    "mfe_r": 1.11,
+    "mae_r": 0.0,
     "management": {
       "protect_at_r": 1.0,
       "partial_at_r": 2.0,
       "trail_at_r": 2.0,
-      "protect_reached": false,
+      "protect_reached": true,
       "partial_reached": false,
       "trail_reached": false,
-      "protect_reached_at_utc": null,
+      "protect_reached_at_utc": "2026-12-25T16:30:00+00:00",
       "partial_reached_at_utc": null,
       "trail_reached_at_utc": null,
       "raw_loss_after_protect": false,
@@ -262426,7 +262426,7 @@
     "selector": {
       "target_r": 2.0,
       "tp1": 0.06722271428571427,
-      "status": "PENDING_ENTRY",
+      "status": "ACTIVE",
       "outcome": null,
       "closed_at_utc": null
     },
@@ -262446,12 +262446,12 @@
       "participation_aligned": true,
       "market_context_aligned": true
     },
-    "status": "PENDING_ENTRY",
-    "entry_time_utc": null,
+    "status": "ACTIVE",
+    "entry_time_utc": "2026-12-25T16:30:00+00:00",
     "closed_at_utc": null,
     "outcome": null,
-    "mfe_r": null,
-    "mae_r": null,
+    "mfe_r": 0.607,
+    "mae_r": 0.0,
     "management": {
       "protect_at_r": 1.0,
       "partial_at_r": 2.0,
