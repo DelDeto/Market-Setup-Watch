@@ -14460,7 +14460,7 @@
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
     "mfe_r": 6.131,
-    "mae_r": 0.032,
+    "mae_r": -0.129,
     "promotion_history": [
       {
         "at_utc": "2026-12-24T00:26:37.092683+00:00",
@@ -14509,7 +14509,7 @@
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
     "mfe_r": 3.572,
-    "mae_r": 0.228,
+    "mae_r": -0.405,
     "promotion_history": [
       {
         "at_utc": "2026-12-24T00:26:37.092683+00:00",
@@ -14851,7 +14851,7 @@
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": false,
-    "mfe_r": -0.136,
+    "mfe_r": 0.635,
     "mae_r": -0.747,
     "promotion_history": [
       {
