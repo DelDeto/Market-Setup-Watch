@@ -14460,7 +14460,7 @@
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
     "mfe_r": 6.131,
-    "mae_r": -0.194,
+    "mae_r": -0.936,
     "promotion_history": [
       {
         "at_utc": "2026-12-24T00:26:37.092683+00:00",
@@ -14607,7 +14607,7 @@
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
     "mfe_r": 7.182,
-    "mae_r": -0.609,
+    "mae_r": -0.999,
     "promotion_history": [
       {
         "at_utc": "2026-12-24T06:35:05.613266+00:00",
@@ -14943,10 +14943,10 @@
       "target_total_r": 5.137,
       "projected_account_profit_pct": 2.83
     },
-    "status": "ACTIVE",
-    "outcome": null,
+    "status": "CLOSED",
+    "outcome": "BE",
     "entry_time_utc": "2026-12-26T11:00:00+00:00",
-    "closed_at_utc": null,
+    "closed_at_utc": "2026-12-27T00:00:00+00:00",
     "tp1_hit": false,
     "tp1_hit_at_utc": null,
     "tp2_hit": false,
@@ -14955,12 +14955,61 @@
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
     "mfe_r": 1.348,
-    "mae_r": -0.959,
+    "mae_r": -1.108,
     "promotion_history": [
       {
         "at_utc": "2026-12-26T07:50:42.357914+00:00",
         "rank": 2,
         "score": 79.37
+      }
+    ]
+  },
+  {
+    "signal_id": "FET_USDT|short|2026-12-27T04:51:10.717340+00:00",
+    "created_at_utc": "2026-12-27T04:51:10.717340+00:00",
+    "symbol": "FET_USDT",
+    "direction": "short",
+    "rank": 1,
+    "score": 86.43,
+    "grade": "A",
+    "entry_lower": 0.07899,
+    "entry_upper": 0.0794,
+    "entry_source": "1H supply",
+    "stop_loss": 0.08038764285714285,
+    "tp1": 0.0768097142857143,
+    "tp2": 0.0744244285714286,
+    "runner_target": 0.06731575,
+    "runner_move_pct": 15.0,
+    "position_plan": {
+      "base_risk_pct": 0.65,
+      "size_label": "FULL",
+      "risk_modifier": 1.0,
+      "recommended_risk_pct": 0.65,
+      "notional_equity_multiple": 0.432,
+      "tp1_close_fraction": 0.35,
+      "tp2_close_fraction": 0.35,
+      "runner_fraction": 0.3,
+      "target_total_r": 5.088,
+      "projected_account_profit_pct": 3.31
+    },
+    "status": "PENDING_ENTRY",
+    "outcome": null,
+    "entry_time_utc": null,
+    "closed_at_utc": null,
+    "tp1_hit": false,
+    "tp1_hit_at_utc": null,
+    "tp2_hit": false,
+    "tp2_hit_at_utc": null,
+    "runner_hit": false,
+    "runner_hit_at_utc": null,
+    "protect_1r_hit": false,
+    "mfe_r": null,
+    "mae_r": null,
+    "promotion_history": [
+      {
+        "at_utc": "2026-12-27T04:51:10.717340+00:00",
+        "rank": 1,
+        "score": 86.43
       }
     ]
   }
