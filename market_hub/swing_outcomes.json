@@ -14693,10 +14693,10 @@
       "target_total_r": 6.717,
       "projected_account_profit_pct": 4.37
     },
-    "status": "PENDING_ENTRY",
-    "outcome": null,
+    "status": "EXPIRED",
+    "outcome": "EXPIRED",
     "entry_time_utc": null,
-    "closed_at_utc": null,
+    "closed_at_utc": "2026-12-27T00:04:46.891322+00:00",
     "tp1_hit": false,
     "tp1_hit_at_utc": null,
     "tp2_hit": false,
@@ -14797,12 +14797,12 @@
     "closed_at_utc": null,
     "tp1_hit": true,
     "tp1_hit_at_utc": "2026-12-26T18:00:00+00:00",
-    "tp2_hit": false,
-    "tp2_hit_at_utc": null,
+    "tp2_hit": true,
+    "tp2_hit_at_utc": "2026-12-26T19:00:00+00:00",
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
-    "mfe_r": 3.995,
+    "mfe_r": 5.211,
     "mae_r": 0.02,
     "promotion_history": [
       {
@@ -14955,7 +14955,7 @@
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
     "mfe_r": 1.348,
-    "mae_r": -0.439,
+    "mae_r": -0.959,
     "promotion_history": [
       {
         "at_utc": "2026-12-26T07:50:42.357914+00:00",
