@@ -14802,7 +14802,7 @@
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
-    "mfe_r": 6.55,
+    "mfe_r": 19.528,
     "mae_r": 0.02,
     "promotion_history": [
       {
@@ -15004,7 +15004,7 @@
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
     "mfe_r": 1.086,
-    "mae_r": -0.457,
+    "mae_r": -0.994,
     "promotion_history": [
       {
         "at_utc": "2026-12-27T04:51:10.717340+00:00",
