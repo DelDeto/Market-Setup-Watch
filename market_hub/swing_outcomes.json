@@ -15003,7 +15003,7 @@
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
-    "mfe_r": 5.672,
+    "mfe_r": 5.89,
     "mae_r": -0.994,
     "promotion_history": [
       {
@@ -15108,6 +15108,11 @@
         "at_utc": "2026-12-28T00:51:50.971639+00:00",
         "rank": 2,
         "score": 79.15
+      },
+      {
+        "at_utc": "2026-12-29T22:11:04.279198+00:00",
+        "rank": 1,
+        "score": 78.4
       }
     ]
   },
@@ -15151,7 +15156,7 @@
     "runner_hit_at_utc": null,
     "protect_1r_hit": false,
     "mfe_r": 0.342,
-    "mae_r": -0.247,
+    "mae_r": -0.731,
     "promotion_history": [
       {
         "at_utc": "2026-12-29T07:45:35.073392+00:00",
