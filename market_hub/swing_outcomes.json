@@ -15003,7 +15003,7 @@
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
-    "mfe_r": 6.611,
+    "mfe_r": 7.5,
     "mae_r": -0.994,
     "promotion_history": [
       {
@@ -15155,7 +15155,7 @@
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
-    "mfe_r": 1.016,
+    "mfe_r": 1.581,
     "mae_r": -0.731,
     "promotion_history": [
       {
@@ -15204,7 +15204,7 @@
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
-    "mfe_r": 1.18,
+    "mfe_r": 1.516,
     "mae_r": -0.095,
     "promotion_history": [
       {
