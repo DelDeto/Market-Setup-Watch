@@ -14802,7 +14802,7 @@
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
-    "mfe_r": 22.407,
+    "mfe_r": 23.665,
     "mae_r": -0.345,
     "promotion_history": [
       {
@@ -15003,7 +15003,7 @@
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
-    "mfe_r": 6.108,
+    "mfe_r": 6.611,
     "mae_r": -0.994,
     "promotion_history": [
       {
@@ -15154,8 +15154,8 @@
     "tp2_hit_at_utc": null,
     "runner_hit": false,
     "runner_hit_at_utc": null,
-    "protect_1r_hit": false,
-    "mfe_r": 0.342,
+    "protect_1r_hit": true,
+    "mfe_r": 1.016,
     "mae_r": -0.731,
     "promotion_history": [
       {
@@ -15203,8 +15203,8 @@
     "tp2_hit_at_utc": null,
     "runner_hit": false,
     "runner_hit_at_utc": null,
-    "protect_1r_hit": false,
-    "mfe_r": 0.585,
+    "protect_1r_hit": true,
+    "mfe_r": 1.18,
     "mae_r": -0.095,
     "promotion_history": [
       {
