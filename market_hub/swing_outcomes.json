@@ -15194,17 +15194,17 @@
       "projected_account_profit_pct": 2.09
     },
     "status": "ACTIVE",
-    "outcome": null,
+    "outcome": "WIN",
     "entry_time_utc": "2026-12-30T05:00:00+00:00",
     "closed_at_utc": null,
-    "tp1_hit": false,
-    "tp1_hit_at_utc": null,
+    "tp1_hit": true,
+    "tp1_hit_at_utc": "2026-12-31T17:00:00+00:00",
     "tp2_hit": false,
     "tp2_hit_at_utc": null,
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
-    "mfe_r": 1.691,
+    "mfe_r": 2.043,
     "mae_r": -0.095,
     "promotion_history": [
       {
@@ -15356,8 +15356,8 @@
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": false,
-    "mfe_r": 0.347,
-    "mae_r": 0.046,
+    "mfe_r": 0.435,
+    "mae_r": -0.739,
     "promotion_history": [
       {
         "at_utc": "2026-12-31T07:58:22.187155+00:00",
