@@ -15309,6 +15309,11 @@
         "at_utc": "2026-12-31T07:58:22.187155+00:00",
         "rank": 1,
         "score": 80.09
+      },
+      {
+        "at_utc": "2026-12-31T14:14:38.246265+00:00",
+        "rank": 1,
+        "score": 79.93
       }
     ]
   },
@@ -15340,9 +15345,9 @@
       "target_total_r": 3.073,
       "projected_account_profit_pct": 1.69
     },
-    "status": "PENDING_ENTRY",
+    "status": "ACTIVE",
     "outcome": null,
-    "entry_time_utc": null,
+    "entry_time_utc": "2026-12-31T09:00:00+00:00",
     "closed_at_utc": null,
     "tp1_hit": false,
     "tp1_hit_at_utc": null,
@@ -15351,8 +15356,8 @@
     "runner_hit": false,
     "runner_hit_at_utc": null,
     "protect_1r_hit": false,
-    "mfe_r": null,
-    "mae_r": null,
+    "mfe_r": 0.347,
+    "mae_r": 0.046,
     "promotion_history": [
       {
         "at_utc": "2026-12-31T07:58:22.187155+00:00",
