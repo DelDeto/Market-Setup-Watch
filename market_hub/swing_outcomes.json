@@ -13234,7 +13234,7 @@
     "runner_hit_at_utc": null,
     "protect_1r_hit": true,
     "mfe_r": 1.765,
-    "mae_r": -0.112,
+    "mae_r": 0.069,
     "promotion_history": [
       {
         "at_utc": "2026-12-17T23:56:10.262828+00:00",
@@ -15319,6 +15319,11 @@
         "at_utc": "2027-01-01T00:21:05.562660+00:00",
         "rank": 1,
         "score": 92.45
+      },
+      {
+        "at_utc": "2027-01-01T15:55:21.077165+00:00",
+        "rank": 2,
+        "score": 81.35
       }
     ]
   },
@@ -15368,6 +15373,104 @@
         "at_utc": "2026-12-31T07:58:22.187155+00:00",
         "rank": 2,
         "score": 78.82
+      }
+    ]
+  },
+  {
+    "signal_id": "TIA_USDT|long|2027-01-01T15:55:21.077165+00:00",
+    "created_at_utc": "2027-01-01T15:55:21.077165+00:00",
+    "symbol": "TIA_USDT",
+    "direction": "long",
+    "rank": 1,
+    "score": 89.32,
+    "grade": "A+",
+    "entry_lower": 0.2523,
+    "entry_upper": 0.2565,
+    "entry_source": "1H demand",
+    "stop_loss": 0.2515639285714286,
+    "tp1": 0.2600721428571428,
+    "tp2": 0.2657442857142856,
+    "runner_target": 0.2928,
+    "runner_move_pct": 15.09,
+    "position_plan": {
+      "base_risk_pct": 0.9,
+      "size_label": "FULL",
+      "risk_modifier": 1.0,
+      "recommended_risk_pct": 0.9,
+      "notional_equity_multiple": 0.807,
+      "tp1_close_fraction": 0.35,
+      "tp2_close_fraction": 0.35,
+      "runner_fraction": 0.3,
+      "target_total_r": 6.162,
+      "projected_account_profit_pct": 5.55
+    },
+    "status": "PENDING_ENTRY",
+    "outcome": null,
+    "entry_time_utc": null,
+    "closed_at_utc": null,
+    "tp1_hit": false,
+    "tp1_hit_at_utc": null,
+    "tp2_hit": false,
+    "tp2_hit_at_utc": null,
+    "runner_hit": false,
+    "runner_hit_at_utc": null,
+    "protect_1r_hit": false,
+    "mfe_r": null,
+    "mae_r": null,
+    "promotion_history": [
+      {
+        "at_utc": "2027-01-01T15:55:21.077165+00:00",
+        "rank": 1,
+        "score": 89.32
+      }
+    ]
+  },
+  {
+    "signal_id": "ADA_USDT|long|2027-01-01T15:55:21.077165+00:00",
+    "created_at_utc": "2027-01-01T15:55:21.077165+00:00",
+    "symbol": "ADA_USDT",
+    "direction": "long",
+    "rank": 3,
+    "score": 80.45,
+    "grade": "A",
+    "entry_lower": 0.1281,
+    "entry_upper": 0.1289,
+    "entry_source": "1H demand",
+    "stop_loss": 0.12489214285714284,
+    "tp1": 0.13571571428571433,
+    "tp2": 0.14293142857142865,
+    "runner_target": 0.147775,
+    "runner_move_pct": 15.0,
+    "position_plan": {
+      "base_risk_pct": 0.65,
+      "size_label": "FULL",
+      "risk_modifier": 1.0,
+      "recommended_risk_pct": 0.3,
+      "notional_equity_multiple": 0.107,
+      "tp1_close_fraction": 0.35,
+      "tp2_close_fraction": 0.35,
+      "runner_fraction": 0.3,
+      "target_total_r": 3.703,
+      "projected_account_profit_pct": 1.11
+    },
+    "status": "PENDING_ENTRY",
+    "outcome": null,
+    "entry_time_utc": null,
+    "closed_at_utc": null,
+    "tp1_hit": false,
+    "tp1_hit_at_utc": null,
+    "tp2_hit": false,
+    "tp2_hit_at_utc": null,
+    "runner_hit": false,
+    "runner_hit_at_utc": null,
+    "protect_1r_hit": false,
+    "mfe_r": null,
+    "mae_r": null,
+    "promotion_history": [
+      {
+        "at_utc": "2027-01-01T15:55:21.077165+00:00",
+        "rank": 3,
+        "score": 80.45
       }
     ]
   }
